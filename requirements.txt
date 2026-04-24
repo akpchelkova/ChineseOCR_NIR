@@ -1,0 +1,5 @@
+PyQt5
+PyQt5-stubs
+numpy
+Pillow
+opencv-python
